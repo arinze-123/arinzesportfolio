@@ -1,0 +1,325 @@
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, "Lucida Grande", Arial,
+    Ubuntu, Cantarell, "Fira Sans", sans-serif;
+  margin: 0;
+}
+header {
+  background: black;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+.name {
+  text-align: center;
+}
+.skill {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin: 0 auto;
+  word-spacing: 29px;
+}
+.skill small {
+  font-size: 15px;
+  font-weight: 400;
+  color: lightblue;
+}
+.menus {
+  text-align: center;
+}
+.menus a {
+  color: white;
+  text-decoration: none;
+}
+a:hover{
+  color: lightblue;
+}
+ul {
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+  gap: 50px;
+}
+.space{
+  margin-top: 250px;
+}
+.sequence-2 {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 24px;
+  font-weight:500 ;
+}
+.about-me {
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 24px;
+  color: black;
+  text-align: center;
+  margin-top: -12px;
+}
+.skills-holder {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 90px;
+  padding: 0px 20px;
+  justify-content: center;
+  margin-top: 40px;
+}
+.html-css {
+  display: flex;
+  flex-direction: column;
+  width: 210px;
+  text-align: center;
+  border-radius: 5px;
+  color: white;
+  background-color: black;
+   box-shadow: 10px 10px rgb(154, 212, 232);
+}
+.html-css h1{
+  font-size: 19px;
+  color: lightblue;
+}
+.skills-holder :hover{
+  transform: scale(1.05);
+}
+.javascript{
+  display: flex;
+  flex-direction: column;
+  width: 210px;
+  text-align: center;
+  border-radius: 5px;
+  color: white;
+  background-color: black;
+   box-shadow: 10px 10px rgb(154, 212, 232);
+}
+.javascript h1{
+  font-size: 19px;
+  color: lightblue;
+}
+.python{
+  display: flex;
+  flex-direction: column;
+  width: 210px;
+  text-align: center;
+  border-radius: 5px;
+  color: white;
+  background-color: black;
+   box-shadow: 10px 10px rgb(154, 212, 232);
+}
+.python h1{
+  font-size: 19px;
+  color: lightblue;
+}
+.data-analysis{
+  display: flex;
+  flex-direction: column;
+  width: 210px;
+  text-align: center;
+  border-radius: 5px;
+  color: white;
+  background-color: black;
+   box-shadow: 10px 10px rgb(154, 212, 232);
+}
+.data-analysis h1{
+  font-size: 19px;
+  color: lightblue;
+}
+.sequence-3 {
+  text-align: center;
+  margin-top: 80px;
+  font-size: 24px;
+  font-weight:500 ;
+}
+.projects-holder{
+  padding: 0 50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.projects-holder :hover{
+  transform: scale(1.05);
+}
+.project-1{
+  margin: 20px;
+  text-align: center;
+  color: lightblue;
+  width: 300px;
+  padding: 10px 10px;
+  height: 300px;
+  border-radius: 5px;
+  background-color: black;
+  box-shadow: 10px 10px rgb(154, 212, 232);
+}
+.project-1 h3{
+  font-size: 26px;
+}
+.project-1 button{
+  background-color: lightblue;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 25px;
+}
+.project-1 button:hover{
+  background-color: lightblue;
+  color: white;
+}
+.project-2{
+  margin: 20px;
+  text-align: center;
+  color: lightblue;
+  width: 300px;
+  padding: 10px 10px;
+  height: 300px;
+  border-radius: 5px;
+  background-color: black;
+  box-shadow: 10px 10px rgb(154, 212, 232);
+}
+.project-2 h3{
+  font-size: 26px;
+}
+.project-2 button{
+  background-color: lightblue;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 25px;
+}
+.project-2 button:hover{
+  background-color: lightblue;
+  color: white;
+}
+.project-3{
+  margin: 20px;
+  text-align: center;
+  color: lightblue;
+  width: 300px;
+  padding: 10px 10px;
+  height: 300px;
+  border-radius: 5px;
+  background-color: black;
+  box-shadow: 10px 10px rgb(154, 212, 232);
+}
+.project-3 h3{
+  font-size: 26px;
+}
+.project-3 button {
+  background-color: lightblue;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 25px;
+}
+.project-3 button:hover{
+  background-color: lightblue;
+  color: white;
+}
+.sequence-4 {
+  text-align: center;
+  margin-top: 80px;
+  font-size: 24px;
+  font-weight:500 ;
+}
+.contact-message {
+  display: block;
+  margin-top: 20px;
+  font-size: 16px;
+  margin-left: 25px;
+  color: black;
+}
+.forms{
+  margin-top: 20px;
+  }
+  form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  input{
+    width: 600px;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1.5px solid lightblue;
+    border-radius: 2px;
+  }
+  textarea {
+    width: 600px;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1.5px solid lightblue;
+    border-radius: 2px;
+  }
+  .forms button{
+    background-color: rgb(18, 181, 235);
+    border: 1px solid black;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+  }
+  .social-media a {
+    color: rgb(18, 181, 235);
+  }
+  .footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 5px 5px;
+  }
+  @media screen and (max-width: 768px) {
+    .projects-holder {
+      flex-direction: column;
+      align-items: center;
+    }
+    .project-1,
+    .project-2,
+    .project-3 {
+      width: 90%;
+    }
+    .skills-hoalder {
+      flex-direction: column;
+      align-items: center;
+    }
+    .skills-holder div {
+      width: 90%;
+      margin: 15px 0;
+    }
+    .sequence-2{
+      font-size: 18px;
+      margin: 30px 0;
+    }
+    .about-me{
+      font-size: 20px;
+      margin: 30px 0;
+    }
+    .sequence-3{
+      font-size: 18px;
+      margin: 0px 0;
+    }
+    .sequence-4{
+      font-size: 18px;
+      margin: 30px 0;
+    }
+    .contact-message{
+      font-size: 15px;
+      text-align: center;
+      margin: 30px 0;
+    }
+   input {
+    width: 90%;
+   }
+   textarea {
+    width: 90%;
+   }
